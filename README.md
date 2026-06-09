@@ -1,4 +1,4 @@
-# Reconstructive Memory Simulator 🧠⚡
+# Reconstructive Memory Simulator 🧠⚡ [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 An interactive, browser-based Hopfield Network simulator designed to demonstrate **Bartlett's Schema Theory** of reconstructive memory. 
 
